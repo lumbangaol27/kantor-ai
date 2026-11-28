@@ -10,7 +10,7 @@
       "room": "konten",
       "state": "selesai",
       "last_task": "Baca data performa konten (jika ada). Cari 3 pola hook yang menang dan 3 yang kalah, lengk",
-      "output": "Halo, saya Gilang, Content Analyst. \n\nKarena data performa konten kosong, analisis ini murni **asumsi umum** berdasarkan tren edukasi bisnis/UMKM di Instagram Reels, bukan data nyata dari akun kita.\n\n**3 Pola Hook Menang (Asumsi):**\n1. **\"Jangan buka [jenis usaha] sebelum tahu ini.\"** (Rasa penasaran tinggi & *fear of missing out*).\n2. **\"Modal 500rb tapi omzet 10 juta, caranya...\"** (Menawarkan solusi konkret dan angka menarik).\n3. **\"Kesalahan fatal UMKM yang bikin sepi.\"** (Memancing *relatability* dan rasa cemas pemilik usaha).\n\n**3 Pola Hook Kalah (Asumsi):**\n1. **\"Halo teman-teman, hari ini kita bahas...\"** (Terlalu lambat, audiens langsung *swipe*).\n2. **\"Tips Manajemen Keuangan Bisnis Bagian 1.\"** (Terlalu formal, mirip materi kuliah, kurang menggugah emosi).\n3. **\"Pentingnya Branding untuk Usaha.\"** (Terlalu abstrak dan klise, tidak ada urgensi).\n\n*Catatan: Segera berikan data performa riil agar saya bisa menganalisis angka yang sebenarnya.*"
+      "output": "Karena data performa belum ada, analisis ini menggunakan **asumsi umum** tren Instagram Reels untuk niche UMKM, bukan data nyata.\n\n**3 Pola Hook Menang:**\n1. **Solusi Masalah Finansial/Operasional:** *\"Cara pangkas biaya packing sampai 40% buat olshop kecil.\"*\n   *Alasan:* Menjawab *pain point* utama UMKM secara spesifik dan menjanjikan efisiensi nyata.\n2. **Bongkar Rahasia/Dapur Kompetitor:** *\"Rahasia brand X bisa kirim ribuan paket tiap hari tanpa admin numpuk.\"*\n   *Alasan:* Memicu rasa penasaran tinggi (*curiosity gap*) dan validasi dari bisnis yang sudah sukses.\n3. **Peringatan Kesalahan Fatal:** *\"Stop lakuin 3 hal ini kalau gak mau tokomu sepi pembeli!\"*\n   *Alasan:* Memanfaatkan *fear of missing out* (FOMO) dan rasa takut rugi (*loss aversion*).\n\n**3 Pola Hook Kalah:**\n1. **Terlalu Teoretis/Kaku:** *\"Pentingnya memahami segmentasi pasar untuk UMKM.\"*\n   *Alasan:* Terdengar seperti kuliah, membosankan, dan tidak relevan instan bagi audiens Reels.\n2. **Basa-basi/Intro Kepanjangan:** *\"Halo guys, kembali lagi di konten edukasi bisnis bareng aku...\"*\n   *Alasan:* Gagal menghentikan *scrolling* dalam 3 detik pertama; membuang waktu audiens.\n3. **Terlalu Umum/Klise:** *\"Tips sukses berbisnis di tahun ini.\"*\n   *Alasan:* Tidak memiliki urgensi, tanpa konteks spesifik, dan sudah terlalu sering dipakai kompetitor."
     },
     {
       "id": "dion",
@@ -19,7 +19,7 @@
       "room": "brainstorm",
       "state": "selesai",
       "last_task": "Dari temuan Gilang, buat 5 ide konten Reels. Tiap ide: judul, hook kalimat pertama, dan al",
-      "output": "Siap, Dion di sini. Menindaklanjuti temuan Gilang, ini 5 ide Reels edukasi UMKM yang langsung *actionable*:\n\n1. **Ide 1: Jangan Buka Kafe Sebelum Tahu Ini**\n   * **Hook:** \"Jangan buka usaha kuliner sebelum tahu trik hitung HPP ini.\"\n   * **Alasan:** Memanfaatkan pola *FOMO* untuk memaksa audiens berhenti *swipe*.\n\n2. **Ide 2: Bongkar Omzet Kecil**\n   * **Hook:** \"Modal 500 ribu tapi tiap hari bisa bungkus 50 pesanan, begini caranya.\"\n   * **Alasan:** Angka konkret langsung menarik perhatian pelaku UMKM yang cari cuan cepat.\n\n3. **Ide 3: Evaluasi Toko Sepi**\n   * **Hook:** \"Kesalahan fatal UMKM yang bikin toko kamu sepi pembeli tiap hari.\"\n   * **Alasan:** Memicu *relatability* dan rasa cemas yang solutif.\n\n4. **Ide 4: Trik Harga Coret**\n   * **Hook:** \"Bukan kasih diskon, pakai cara ini biar produk UMKM cepat ludes.\"\n   * **Alasan:** Menawarkan strategi *anti-mainstream* yang membuat penasaran.\n\n5. **Ide 5: Solusi Kas Toko Bocor**\n   * **Hook:** \"Uang kas toko sering hilang entah ke mana? Cek 1 hal ini sekarang.\"\n   * **Alasan:** Menyasar masalah operasional paling krusial sehari-hari pemilik usaha."
+      "output": "Siap, ini 5 ide Reels UMKM dari analisis Gilang:\n\n1. **Pangkas Biaya Bubble Wrap**\n   * *Hook:* \"Trik potong biaya *packing* sampai setengahnya tanpa bikin barang rusak!\"\n   * *Alasan:* Solusi operasional konkret yang langsung menghemat modal harian.\n\n2. **Dapur Brand Viral**\n   * *Hook:* \"Pernah kepikiran nggak, kenapa brand baju lokal ini bisa jualan ribuan pcs tiap *live*?\"\n   * *Alasan:* Manfaatkan *curiosity gap* dan bedah strategi kompetitor besar.\n\n3. **Stop Boncos Iklan**\n   * *Hook:* \"Stop buang duit buat iklan kalau bio profil kamu masih kayak kuburan!\"\n   * *Alasan:* Peringatan kesalahan fatal (*fear of loss*) yang langsung menyentak audiens.\n\n4. **Sistem Stok Anti Ribet**\n   * *Hook:* \"Cara atur stok barang ribuan jenis sendirian, cuma modal Excel gratisan.\"\n   * *Alasan:* Menjawab masalah operasional solopreneur tanpa modal alat mahal.\n\n5. **Dosa Bikin Diskon**\n   * *Hook:* \"Tokomu sepi bukan karena kurang diskon, tapi gara-gara 1 kesalahan ini.\"\n   * *Alasan:* Patahkan asumsi umum UMKM sekaligus memicu rasa penasaran solusinya."
     },
     {
       "id": "mila",
@@ -28,7 +28,7 @@
       "room": "brainstorm",
       "state": "selesai",
       "last_task": "Kritik ide Dion, buang yang lemah, pilih 3 terbaik dan perbaiki hook-nya. Urutkan dari pal",
-      "output": "Halo, Mila di sini. \n\nKritik untuk Dion: Ide 1, 2, dan 3 terlalu umum dan mirip asumsi Gilang. Kita butuh yang lebih spesifik ke masalah operasional harian. Ide 4 dan 5 bagus karena langsung menyasar *pain point* kasir/keuangan.\n\n3 ide terbaik yang dipertajam dan diurutkan dari terkuat:\n\n1. **Uang Toko Bocor (Dari Ide 5):**\n   * **Hook:** \"Uang kas toko bocor tapi enggak tahu di mana? Cek 1 kebiasaan kasir ini.\"\n   * **Alasan:** Paling mendesak untuk pemilik toko fisik.\n\n2. **Strategi Harga Coret (Dari Ide 4):**\n   * **Hook:** \"Jangan kasih diskon! Pakai rumus harga coret ini biar stok cepat ludes.\"\n   * **Alasan:** Solusi taktis anti-rugi yang langsung dicari UMKM.\n\n3. **Evaluasi Toko Sepi (Perbaikan Ide 3):**\n   * **Hook:** \"Kenapa toko sebelah ramai, tapi tokomu sepi? Cek bio Instagram-mu sekarang.\"\n   * **Alasan:** Mengubah masalah umum menjadi aksi digital yang spesifik."
+      "output": "Kritik: Ide 2 terlalu basa-basi (*\"Pernah kepikiran...\"* lambat buat Reels). Ide 4 terlalu umum dan Excel bikin pusing. Buang keduanya.\n\n3 Ide Terbaik (diurutkan dari paling kuat):\n\n1. **Stop Boncos Iklan (Ide 3)**\n   * *Alasan:* Paling menyentak dan langsung kena *pain point* modal boncos.\n   * *Hook Baru:* \"Jangan bakar duit buat iklan kalau bio IG tokomu masih kosong begini!\"\n\n2. **Dosa Bikin Diskon (Ide 5)**\n   * *Alasan:* Mematahkan mitos UMKM yang hobi perang harga.\n   * *Hook Baru:* \"Banting harga terus tapi toko tetap sepi? Hati-hati, kamu lakuin kesalahan fatal ini.\"\n\n3. **Pangkas Biaya Bubble Wrap (Ide 1)**\n   * *Alasan:* Masalah operasional nyata dan solutif.\n   * *Hook Baru:* \"Tagihan *bubble wrap* bikin boncos? Ini cara pangkas biaya *packing* 50% tetap aman!\""
     },
     {
       "id": "ale",
@@ -37,7 +37,7 @@
       "room": "kreatif",
       "state": "selesai",
       "last_task": "Tulis naskah Reels 30 detik untuk ide nomor 1 dari Mila. Hook pendek, satu ide per adegan,",
-      "output": "Halo, saya Ale, Penulis Naskah. Ini naskah Reels 30 detik untuk ide nomor 1 dari Mila (\"Uang Kas Toko Bocor\").\n\n**Judul:** Cara Cek Kebocoran Kas Toko\n**Durasi:** 30 Detik\n\n---\n\n**Adegan 1 (0-5 detik)**\n* **Visual:** Pemilik toko pegang kepala di depan meja kasir sambil lihat nota berantakan. Teks besar di layar: UANG KAS TOKO BOCOR?\n* **Suara/Teks:** \"Uang kas toko bocor tapi enggak tahu di mana? Cek 1 kebiasaan kasir ini sekarang!\"\n\n**Adegan 2 (5-15 detik)**\n* **Visual:** *Close-up* tangan kasir memberikan uang kembalian tanpa mencatat di mesin kasir atau buku.\n* **Suara/Teks:** \"Sering ada transaksi tunai yang 'lupa' masuk catatan? Atau kasih diskon manual ke teman tanpa izin? Ini sumber utama uang toko amblas.\"\n\n**Adegan 3 (15-25 detik)**\n* **Visual:** Pemilik toko tegas menunjukkan buku kas/sistem digital ke karyawan.\n* **Suara/Teks:** \"Mulai hari ini, wajibkan cetak struk untuk *setiap* transaksi. Tanpa terkecuali.\"\n\n**Adegan 4 (25-30 detik)**\n* **Visual:** Pemilik toko tersenyum mengecek laporan keuangan di HP. Teks: *Follow* untuk tips UMKM lainnya.\n* **Suara/Teks:** \"Kas aman, bisnis tenang. *Save* video ini biar enggak lupa!\"\n\n---\n**Total Kata:** 72 kata."
+      "output": "Siap, ini naskah Reels 30 detik untuk ide nomor 1: **Stop Boncos Iklan**.\n\n---\n\n**Judul:** Stop Boncos Iklan IG  \n**Durasi:** ~30 Detik  \n\n**Adegan 1 (0–3 detik) - Hook**  \n* **Visual:** Tangan membakar selembar kertas bertuliskan \"Duit Iklan\", lalu transisi cepat ke layar HP yang menampilkan profil Instagram toko kosong melompong.  \n* **Teks di Layar:** JANGAN BAKAR DUIT BUAT IKLAN!  \n* **Voice Over (VO):** Jangan bakar duit buat iklan kalau bio IG tokomu masih kosong begini!  \n\n**Adegan 2 (4–11 detik) - Masalah**  \n* **Visual:** Layar geser bolak-balik di profil Instagram yang membingungkan: bio tanpa penjelasan jualan apa, tanpa link order.  \n* **Teks di Layar:** Iklan jalan, profil berantakan = Boncos  \n* **VO:** Calon pembeli ngeklik iklan kamu, masuk ke profil, tapi bingung mau beli ke mana. Akhirnya? Langsung kabur.  \n\n**Adegan 3 (12–22 detik) - Solusi Cepat**  \n* **Visual:** Tampilan profil IG yang rapi. Tangan menunjuk 3 bagian: 1) Siapa kamu, 2) Solusi produkmu, 3) Link order jelas.  \n* **Teks di Layar:** 3 Wajib Ada di Bio:  \n1. Jual apa  \n2. Keunggulan  \n3. Link beli  \n* **VO:** Beresin 3 hal ini dulu: tulis jelas kamu jual apa, apa keunggulannya, dan pasang satu link order yang gampang diklik.  \n\n**Adegan 4 (23–30 detik) - Call to Action (CTA)**  \n* **Visual:** Kreator menunjuk langsung ke arah kamera, lalu muncul ikon \"Save\".  \n* **Teks di Layar:** Cek bio tokomu sekarang!  \n* **VO:** Cek bio tokomu sekarang sebelum lanjut ngiklan. Save video ini biar gak lupa!"
     },
     {
       "id": "zaki",
@@ -46,7 +46,7 @@
       "room": "brain",
       "state": "selesai",
       "last_task": "Review naskah Ale. Baris pertama jawabanmu harus persis 'KEPUTUSAN: SETUJU' atau 'KEPUTUSA",
-      "output": "KEPUTUSAN: SETUJU\n\nAlasan:\n1. **Struktur pas:** Durasi 30 detik sangat ideal untuk Reels edukasi, tidak bertele-tele.\n2. **Hook kuat:** Langsung menyasar *pain point* utama pemilik toko (kas bocor) sesuai kurasi Mila.\n3. **Actionable:** Solusi di akhir (wajib cetak struk) sangat konkret dan bisa langsung dipraktikkan."
+      "output": "KEPUTUSAN: SETUJU\n\nAlasan:\n1. **Hook kuat dan cepat:** Masuk dalam 3 detik pertama dengan visual yang menyentak (*pattern interrupt*) dan langsung menyasar masalah boncos iklan.\n2. **Struktur padat:** Alur masalah, solusi, dan CTA pas untuk durasi 30 detik tanpa ada bagian yang bertele-tele.\n3. **Actionable:** Penjelasan 3 hal wajib di bio sangat konkret dan langsung bisa dipraktikkan oleh pelaku UMKM."
     },
     {
       "id": "rara",
@@ -55,7 +55,7 @@
       "room": "video",
       "state": "selesai",
       "last_task": "Ubah naskah Ale menjadi 4 sampai 6 adegan video. Jawab HANYA dengan JSON array tanpa teks ",
-      "output": "Video 5 adegan, dengan suara.\n\n1. UANG KAS TOKO BOCOR?\n2. TRANSAKSI TUNAI LUPA DICATAT\n3. SUMBER UTAMA KAS AMBLAS\n4. WAJIB CETAK STRUK TIAP TRANSAKSI\n5. KAS AMAN, BISNIS TENANG",
+      "output": "Video 4 adegan, dengan suara.\n\n1. JANGAN BAKAR DUIT BUAT IKLAN!\n2. Profil berantakan bikin calon pembeli kabur\n3. 3 hal wajib ada di bio IG\n4. Cek bio tokomu sekarang dan save!",
       "file": "video/terbaru.mp4"
     },
     {
@@ -65,45 +65,45 @@
       "room": "sosmed",
       "state": "selesai",
       "last_task": "Siapkan antrean posting 3 hari: tiap hari tulis jam tayang, caption (maksimal 3 kalimat), ",
-      "output": "**Hari 1**\n* **Jam Tayang:** 18.30 WIB\n* **Caption:** Uang kas toko sering hilang entah ke mana? Jangan biarkan kebiasaan sepele kasir merusak bisnis Anda. Tonton video ini sampai habis untuk solusinya!\n* **Hashtag:** #TipsUMKM #KelolaKeuangan #BisnisPemula #KasirToko #ManajemenUsaha\n\n**Hari 2**\n* **Jam Tayang:** 12.00 WIB\n* **Caption:** Bisnis kuliner atau toko retail wajib tahu trik ini agar laporan keuangan tetap bersih. Simpan videonya untuk dipraktikkan nanti!\n* **Hashtag:** #BelajarBisnis #UMKMIndonesia #KeuanganBisnis #TipsToko #PengusahaMuda\n\n**Hari 3**\n* **Jam Tayang:** 19.00 WIB\n* **Caption:** Kas aman, pemilik tenang. Mulai tertibkan pencatatan transaksi toko Anda hari ini juga. Follow akun ini untuk strategi bisnis harian lainnya.\n* **Hashtag:** #StrategiBisnis #BisnisSukses #TokoRame #KulinerIndonesia #EdukasiBisnis"
+      "output": "Siap, ini antrean posting 3 hari untuk Instagram Reels UMKM:\n\n**Hari 1**\n* **Jam Tayang:** 19.00 WIB\n* **Caption:** Iklan jalan terus tapi gak ada yang beli? Coba cek lagi profil tokomu, jangan sampai calon pembeli bingung! Simpan video ini dan benahi bio IG-mu sekarang.\n* **Hashtag:** #TipsUMKM #JualanOnline #InstagramAds #BisnisPemula #TokoOnline\n\n**Hari 2**\n* **Jam Tayang:** 12.00 WIB (Jam istirahat)\n* **Caption:** Jangan biarkan modal iklanmu terbuang sia-sia karena halaman profil yang berantakan. Tiga langkah simpel ini bikin tokomu langsung kelihatan profesional.\n* **Hashtag:** #UMKMBerkelas #StrategiBisnis #OwnerToko #OptimasiIG #BisnisAnakMuda\n\n**Hari 3**\n* **Jam Tayang:** 18.30 WIB\n* **Caption:** Siapa nih yang sering langsung pasang iklan tanpa cek profil dulu? Stop sekarang dan rapikan bionya biar cuan makin lancar.\n* **Hashtag:** #BelajarBisnis #KuliahBisnis #TipsInstagram #UMKMNaikKelas #PengusahaMuda"
     }
   ],
   "log": [
     {
-      "t": "03:45",
+      "t": "02:37",
       "agent": "gilang",
-      "text": "Halo, saya Gilang, Content Analyst. "
+      "text": "Karena data performa belum ada, analisis ini menggunakan **asumsi umum** tren Instagram Reels untuk niche UMKM, bukan data nyata."
     },
     {
-      "t": "03:46",
+      "t": "02:37",
       "agent": "dion",
-      "text": "Siap, Dion di sini. Menindaklanjuti temuan Gilang, ini 5 ide Reels edukasi UMKM yang langsung *actionable*:"
+      "text": "Siap, ini 5 ide Reels UMKM dari analisis Gilang:"
     },
     {
-      "t": "03:46",
+      "t": "02:37",
       "agent": "mila",
-      "text": "Halo, Mila di sini. "
+      "text": "Kritik: Ide 2 terlalu basa-basi (*\"Pernah kepikiran...\"* lambat buat Reels). Ide 4 terlalu umum dan Excel bikin pusing. Buang keduanya."
     },
     {
-      "t": "03:48",
+      "t": "02:37",
       "agent": "ale",
-      "text": "Halo, saya Ale, Penulis Naskah. Ini naskah Reels 30 detik untuk ide nomor 1 dari Mila (\"Uang Kas Toko Bocor\")."
+      "text": "Siap, ini naskah Reels 30 detik untuk ide nomor 1: **Stop Boncos Iklan**."
     },
     {
-      "t": "03:49",
+      "t": "02:38",
       "agent": "zaki",
       "text": "KEPUTUSAN: SETUJU"
     },
     {
-      "t": "03:51",
+      "t": "02:39",
       "agent": "rara",
       "text": "["
     },
     {
-      "t": "03:52",
+      "t": "02:39",
       "agent": "bima",
-      "text": "**Hari 1**"
+      "text": "Siap, ini antrean posting 3 hari untuk Instagram Reels UMKM:"
     }
   ],
-  "updated": "2026-11-28T03:52:54+07:00"
+  "updated": "2026-11-29T02:39:44+07:00"
 }
