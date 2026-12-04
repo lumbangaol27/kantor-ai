@@ -10,7 +10,7 @@
       "room": "konten",
       "state": "selesai",
       "last_task": "Baca data performa konten (jika ada). Cari 3 pola hook yang menang dan 3 yang kalah, lengk",
-      "output": "Karena data performa kosong, analisis ini menggunakan **asumsi umum terbaik** untuk Instagram Reels edukasi bisnis kecil/UMKM.\n\n**3 Pola Hook yang Menang (Asumsi):**\n1. **\"Jangan Buka Toko Sebelum Tahu Ini\"** – Efektif karena memicu *FOMO* (takut rugi) dan rasa penasaran tinggi bagi pelaku UMKM.\n2. **\"Cara Bikin Pembeli Malu Nawar\"** – Relevan dengan masalah sehari-hari pemilik bisnis (margin tipis).\n3. **\"Gara-gara Salah Catat, UMKM Ini Rugi Jutaan\"** – Studi kasus gagal menarik perhatian karena langsung menyentuh titik nyeri (*pain point*).\n\n**3 Pola Hook yang Kalah (Asumsi):**\n1. **\"Halo Semula, Hari Ini Kita Belajar Akuntansi\"** – Terlalu formal dan mirip pelajaran sekolah, audiens langsung *swipe*.\n2. **\"Tips Bisnis Bagian ke-15\"** – Penonton baru merasa ketinggalan dan tidak ada urgensi untuk menonton.\n3. **\"Pentingnya Laporan Keuangan\"** – Terlalu abstrak dan membosankan, tidak menawarkan solusi cepat.\n\n*Catatan: Ini adalah asumsi umum berdasarkan tren konten edukasi UMKM, bukan dari data nyata akun kamu. Silakan masukkan data performa agar analisis bisa disesuaikan dengan fakta.*"
+      "output": "Halo! Saya Gilang, Content Analyst di kantor AI. \n\nKarena data performa belum diberikan, analisis di bawah ini murni **asumsi umum berdasarkan tren industri**, bukan dari data nyata akun kita.\n\n**3 Pola Hook yang Menang (Asumsi):**\n1. **Pola \"Bongkar Rahasia/Biaya\":** Cth: *\"Modal cuma Rp50 ribu, kok bisa jualan tiap hari?\"* — Menarik karena penonton penasaran dengan angka konkret dan logika bisnis.\n2. **Pola \"Kesalahan Fatal\":** Cth: *\"3 kesalahan UMKM bikin boncos sebelum 6 bulan.\"* — Memanfaatkan *loss aversion* (takut rugi) pelaku usaha.\n3. **Pola \"Solusi Instan/Tools Gratis\":** Cth: *\"Cara otomatisin laporan keuangan pakai HP doang.\"* — Menawarkan kepraktisan untuk masalah pelik.\n\n**3 Pola Hook yang Kalah (Asumsi):**\n1. **Pola \"Teori Akademis\":** Cth: *\"Pentingnya Manajemen Rantai Pasok untuk UMKM.\"* — Terlalu kaku dan membosankan untuk format Reels.\n2. **Pola \"Pertanyaan Klise\":** Cth: *\"Mau omset naik gak minggu ini?\"* — Terlalu umum dan sering dipakai akun lain (spam-like).\n3. **Pola \"Intro Bertele-tele\":** Cth: *\"Halo teman-teman, hari ini saya mau bahas tentang...\"* — Membuang waktu penonton di 3 detik pertama sehingga langsung *swipe*. \n\nMohon masukkan data performa aslinya agar saya bisa menganalisis data riil kita."
     },
     {
       "id": "dion",
@@ -19,70 +19,91 @@
       "room": "brainstorm",
       "state": "selesai",
       "last_task": "Dari temuan Gilang, buat 5 ide konten Reels. Tiap ide: judul, hook kalimat pertama, dan al",
-      "output": "Siap. Berdasarkan analisis Gilang, ini 5 ide Reels untuk UMKM:\n\n1. **Jangan Buka Toko Sebelum Tahu Ini**\n   * **Hook:** \"Jangan buka cabang baru sebelum cek 3 hal ini!\"\n   * **Alasan:** Memicu rasa takut salah langkah (*FOMO*) pada pemilik usaha yang mau ekspansi.\n\n2. **Cara Bikin Pembeli Malu Nawar**\n   * **Hook:** \"Gimana cara tolak nawar sadis tanpa bikin pembeli kabur?\"\n   * **Alasan:** Menyelesaikan masalah klasik UMKM soal menjaga margin profit.\n\n3. **Gara-gara Salah Catat, Rugi Jutaan**\n   * **Hook:** \"Warung ini hampir bangkrut cuma karena salah catat Rp5.000!\"\n   * **Alasan:** Studi kasus nyata membuat penonton penasaran dengan akibat fatal dari hal sepele.\n\n4. **Bedah Kasus Modal Kecil**\n   * **Hook:** \"Modal Rp500 ribu jadi jutaan, caranya cuma 1 langkah ini.\"\n   * **Alasan:** Menawarkan solusi cepat dan praktis yang sangat dicari pebisnis pemula.\n\n5. **Stop Main Bakar Uang Iklan**\n   * **Hook:** \"Stop pasang iklan kalau belum paham rumus ini, boncos!\"\n   * **Alasan:** Peringatan tegas untuk menyelamatkan anggaran *marketing* UMKM dari kerugian."
+      "output": "Halo! Saya Dion, Brainstormer. Berdasarkan analisis Gilang, ini 5 ide Reels untuk UMKM:\n\n1. **Ide:** Modal Kecil\n   * **Judul:** Jualan Laris Modal Tipis\n   * **Hook:** \"Modal cuma Rp50 ribu, kok bisa jualan tiap hari?\"\n   * **Alasan:** Memancing rasa penasaran lewat angka konkret dan logika bisnis.\n\n2. **Ide:** Hindari Boncos\n   * **Judul:** Jebakan Keuangan UMKM\n   * **Hook:** \"3 kesalahan UMKM bikin boncos sebelum 6 bulan.\"\n   * **Alasan:** Memanfaatkan rasa takut rugi (*loss aversion*) pelaku usaha.\n\n3. **Ide:** Tools Praktis\n   * **Judul:** Pembukuan Lewat HP\n   * **Hook:** \"Cara otomatisin laporan keuangan pakai HP doang.\"\n   * **Alasan:** Menawarkan solusi praktis untuk masalah yang paling dihindari UMKM.\n\n4. **Ide:** Bongkar Omset\n   * **Judul:** Rahasia Warung Rame\n   * **Hook:** \"Gimana cara warung sebelah bisa omset 10 juta sehari?\"\n   * **Alasan:** Memicu rasa ingin tahu terhadap strategi kompetitor.\n\n5. **Ide:** Efisiensi Waktu\n   * **Judul:** Berhenti Repot Catat Manual\n   * **Hook:** \"Stop catat nota manual kalau nggak mau waktu habis.\"\n   * **Alasan:** Langsung menohok masalah sehari-hari pemilik bisnis kecil."
     },
     {
       "id": "mila",
       "name": "Mila",
       "role": "Brainstormer",
       "room": "brainstorm",
-      "state": "error",
+      "state": "selesai",
       "last_task": "Kritik ide Dion, buang yang lemah, pilih 3 terbaik dan perbaiki hook-nya. Urutkan dari pal",
-      "output": "Semua model gagal. gemini-flash-latest: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u | gemini-flash-lite-latest: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u | gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u | gemini-3.1-flash-lite: HTTP 503 {\n"
+      "output": "Halo! Saya Mila, Brainstormer. \n\n**Kritik untuk Dion:** Ide 1, 2, dan 3 sudah kuat karena berbasis *loss aversion* dan solusi cepat. Ide 4 dan 5 terlalu umum dan kurang tajam untuk 3 detik pertama Reels. \n\n**3 Ide Terbaik yang Diperbaiki (Urutan dari Paling Kuat):**\n\n1. **Pembukuan Instan (Paling Kuat)**\n   * **Hook Baru:** \"Stop catat manual! Ini cara bikin laporan laba-rugi cuma 5 menit pakai HP.\"\n   * **Alasan:** Solusi paling dicari pemilik UMKM yang benci pembukuan rumit.\n\n2. **Cegah Boncos**\n   * **Hook Baru:** \"Jangan buka cabang baru sebelum cek 3 hal ini, dijamin bikin boncos!\"\n   * **Alasan:** Memanfaatkan rasa takut rugi (*loss aversion*) dengan peringatan mendesak.\n\n3. **Modal Kecil**\n   * **Hook Baru:** \"Modal pas-pasan? Ini 3 ide jualan modal Rp50 ribu tapi cuan tiap hari.\"\n   * **Alasan:** Angka konkret langsung memicu rasa penasaran penonton."
     },
     {
       "id": "ale",
       "name": "Ale",
       "role": "Penulis Naskah",
       "room": "kreatif",
-      "state": "menunggu",
-      "last_task": "Belum masuk shift",
-      "output": ""
+      "state": "selesai",
+      "last_task": "Tulis naskah Reels 30 detik untuk ide nomor 1 dari Mila. Hook pendek, satu ide per adegan,",
+      "output": "Halo, saya Ale, Penulis Naskah. Ini naskah Reels 30 detik berdasarkan ide terbaik Mila.\n\n**Judul:** Pembukuan Instan\n**Target Durasi:** 30 detik\n\n---\n\n**[00:00 - 00:03] Scene 1 (Hook)**\n* **Visual:** Pemilik UMKM pusing memegang tumpukan nota kertas sambil menatap layar HP. Teks besar di layar: \"STOP CATAT MANUAL!\"\n* **Suara/Teks:** \"Stop catat manual! Ini cara bikin laporan laba-rugi cuma 5 menit pakai HP.\"\n\n**[00:03 - 00:15] Scene 2 (Masalah & Solusi Cepat)**\n* **Visual:** Rekaman layar (*screen recording*) membuka aplikasi spreadsheet gratis di HP, lalu mengetik cepat beberapa angka penjualan harian.\n* **Suara/Teks:** \"Nggak usah pakai rumus ribet. Cukup download template gratis ini di bio, masukkan pemasukan dan pengeluaran harian.\"\n\n**[00:15 - 00:25] Scene 3 (Hasil/Benefit)**\n* **Visual:** Tampilan layar berubah menunjukkan grafik keuntungan bulanan yang otomatis jadi. Pemilik usaha tersenyum lega.\n* **Suara/Teks:** \"Dalam hitungan detik, grafik laba-rugi langsung kelihatan. Kamu jadi tahu produk mana yang paling cuan.\"\n\n**[00:25 - 00:30] Scene 4 (Call to Action)**\n* **Visual:** Close up wajah kreator menunjuk ke arah bawah. Teks di layar: \"Ketik 'MAU' di komen!\"\n* **Suara/Teks:** \"Mau template gratisnya? Komentar 'MAU' sekarang, nanti saya kirim link-nya!\"\n\n---\n**Total Kata:** 92 kata."
     },
     {
       "id": "zaki",
       "name": "Zaki",
       "role": "Manajer (The Brain)",
       "room": "brain",
-      "state": "menunggu",
-      "last_task": "Belum masuk shift",
-      "output": ""
+      "state": "selesai",
+      "last_task": "Review naskah Ale. Baris pertama jawabanmu harus persis 'KEPUTUSAN: SETUJU' atau 'KEPUTUSA",
+      "output": "KEPUTUSAN: SETUJU\n\nAlasan:\n1. Durasi 30 detik sangat pas untuk ritme Instagram Reels.\n2. Hook langsung menohok masalah utama UMKM (benci catat manual) dan menawarkan solusi konkret.\n3. Call to action (CTA) jelas dan memancing interaksi di kolom komentar (*engagement*)."
     },
     {
       "id": "rara",
       "name": "Rara",
       "role": "Editor Video",
       "room": "video",
-      "state": "menunggu",
-      "last_task": "Belum masuk shift",
-      "output": ""
+      "state": "selesai",
+      "last_task": "Ubah naskah Ale menjadi 4 sampai 6 adegan video. Jawab HANYA dengan JSON array tanpa teks ",
+      "output": "Video 5 adegan, dengan suara.\n\n1. STOP CATAT MANUAL!\n2. Tanpa rumus ribet!\n3. Grafik laba langsung jadi\n4. Ketik 'MAU' di komen!\n5. Simpan & ikuti untuk tips bisnis!",
+      "file": "video/terbaru.mp4"
     },
     {
       "id": "bima",
       "name": "Bima",
       "role": "Media Sosial",
       "room": "sosmed",
-      "state": "menunggu",
-      "last_task": "Belum masuk shift",
-      "output": ""
+      "state": "selesai",
+      "last_task": "Siapkan antrean posting 3 hari: tiap hari tulis jam tayang, caption (maksimal 3 kalimat), ",
+      "output": "Halo! Saya Bima, Media Sosial. Ini antrean posting Reels untuk 3 hari ke depan berdasarkan naskah yang disetujui:\n\n**Hari 1**\n* **Jam Tayang:** 19.00 WIB\n* **Caption:** Capek tiap malam lembur hitung nota manual? Pakai cara praktis ini aja biar laporan keuangan beres dalam 5 menit. Cek link di bio untuk templatenya!\n* **Hashtag:** #TipsUMKM #BisnisKecil #PembukuanUsaha #UMKMIndonesia #KelolaKeuangan\n\n**Hari 2**\n* **Jam Tayang:** 12.00 WIB\n* **Caption:** Siapa nih yang masih sering pusing bikin laporan laba-rugi? Tonton video ini sampai habis buat tahu trik cepatnya pakai HP doang.\n* **Hashtag:** #BisnisPemula #TipsBisnis #AplikasiKeuangan #UMKMTangguh #BelajarBisnis\n\n**Hari 3**\n* **Jam Tayang:** 18.30 WIB\n* **Caption:** Jangan biarkan waktu habis cuma buat catat transaksi manual. Mulai otomatiskan bisnismu hari ini! Ketik \"MAU\" di komentar buat dapatkan filenya.\n* **Hashtag:** #PengusahaMuda #BisnisOnline #StrategiBisnis #UMKMNaikKelas #ProduktivitasBisnis"
     }
   ],
   "log": [
     {
-      "t": "21:37",
+      "t": "03:25",
       "agent": "gilang",
-      "text": "Karena data performa kosong, analisis ini menggunakan **asumsi umum terbaik** untuk Instagram Reels edukasi bisnis kecil/UMKM."
+      "text": "Halo! Saya Gilang, Content Analyst di kantor AI. "
     },
     {
-      "t": "21:37",
+      "t": "03:26",
       "agent": "dion",
-      "text": "Siap. Berdasarkan analisis Gilang, ini 5 ide Reels untuk UMKM:"
+      "text": "Halo! Saya Dion, Brainstormer. Berdasarkan analisis Gilang, ini 5 ide Reels untuk UMKM:"
     },
     {
-      "t": "21:37",
+      "t": "03:26",
       "agent": "mila",
-      "text": "Gagal: Semua model gagal. gemini-flash-latest: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing"
+      "text": "Halo! Saya Mila, Brainstormer. "
+    },
+    {
+      "t": "03:27",
+      "agent": "ale",
+      "text": "Halo, saya Ale, Penulis Naskah. Ini naskah Reels 30 detik berdasarkan ide terbaik Mila."
+    },
+    {
+      "t": "03:28",
+      "agent": "zaki",
+      "text": "KEPUTUSAN: SETUJU"
+    },
+    {
+      "t": "03:31",
+      "agent": "rara",
+      "text": "["
+    },
+    {
+      "t": "03:31",
+      "agent": "bima",
+      "text": "Halo! Saya Bima, Media Sosial. Ini antrean posting Reels untuk 3 hari ke depan berdasarkan naskah yang disetujui:"
     }
   ],
-  "updated": "2026-12-03T21:37:36+07:00"
+  "updated": "2026-12-05T03:31:31+07:00"
 }
