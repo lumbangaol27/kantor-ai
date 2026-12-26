@@ -10,7 +10,7 @@
       "room": "konten",
       "state": "selesai",
       "last_task": "Baca data performa konten (jika ada). Cari 3 pola hook yang menang dan 3 yang kalah, lengk",
-      "output": "Karena data performa belum ada, analisis ini menggunakan **asumsi umum terbaik** untuk *niche* edukasi UMKM di Instagram Reels. Ini bukan data nyata dari akun kita.\n\n**3 Pola Hook yang Menang (Asumsi):**\n1. **\"Jangan Buka Toko Sebelum Tahu Ini\"** – *Alasan:* Memicu rasa takut rugi (*FOMO*) dan rasa ingin tahu tinggi.\n2. **\"Modal 50 Ribu, Bisa Jualan Apa?\"** – *Alasan:* Relevan dengan masalah utama UMKM (modal terbatas) dan langsung menawarkan solusi praktis.\n3. **\"Kesalahan Fatal Pemula saat Buka TikTok Shop\"** – *Alasan:* Orang suka belajar dari kesalahan orang lain agar tidak boncos.\n\n**3 Pola Hook yang Kalah (Asumsi):**\n1. **\"Tips Bisnis Hari Ini\"** – *Alasan:* Terlalu generik, membosankan, dan tidak ada urgensi.\n2. **\"Definisi *Cash Flow* yang Sehat\"** – *Alasan:* Terlalu akademis/teoritis, membuat penonton langsung *scrolling*.\n3. **\"Cara Saya Mendapatkan 10 Juta Pertama\"** – *Alasan:* Sering disangka *flexing* atau penipuan, tingkat kepercayaan rendah jika belum ada otoritas kuat.\n\nSilakan masukkan data performa riil agar saya bisa menganalisis data yang sesungguhnya."
+      "output": "Karena data performa kosong, analisis ini menggunakan **asumsi umum terbaik**, bukan data nyata dari akun.\n\n**3 Pola Hook Menang (Asumsi):**\n1. **\"Jangan Bikin [Kesalahan] Ini Kalau Mau [Hasil]!\"** – Efektif karena memicu *loss aversion* (rasa takut rugi).\n2. **\"Cara Gampang Atur Keuangan UMKM Tanpa Pusing.\"** – Menawarkan solusi instan atas masalah krusial pebisnis kecil.\n3. **\"Modal 50 Ribu, Bisa Jualan Apa?\"** – Menarik perhatian karena relevan dengan keterbatasan modal UMKM.\n\n**3 Pola Hook Kalah (Asumsi):**\n1. **\"Halo Semuanya, Hari Ini Kita Bahas Bisnis.\"** – Terlalu kaku, lambat, dan membosankan untuk audiens Reels.\n2. **\"Definisi Bisnis Kecil Menurut Ahli Ekonomi.\"** – Terlalu teoritis, tidak aplikatif untuk pelaku UMKM.\n3. **\"Tips Bisnis Bagian ke-15.\"** – Tidak ada nilai unik; penonton tidak tahu apa untungnya menonton (*WIIFT - What's In It For Me*).\n\n*Catatan: Tempel data performa asli agar analisis bisa disesuaikan dengan performa riil akun.*"
     },
     {
       "id": "dion",
@@ -19,7 +19,7 @@
       "room": "brainstorm",
       "state": "selesai",
       "last_task": "Dari temuan Gilang, buat 5 ide konten Reels. Tiap ide: judul, hook kalimat pertama, dan al",
-      "output": "Siap, ini 5 ide Reels edukasi UMKM berdasarkan analisis Gilang:\n\n1. **Jangan Buka Toko Sebelum Tahu Ini**\n   * **Hook:** \"Mau buka usaha? Stop dulu, jangan sewa tempat sebelum cek hal ini.\"\n   * **Alasan:** Memicu rasa takut rugi (*FOMO*) dan cegah boncos.\n\n2. **Modal 50 Ribu, Bisa Jualan Apa?**\n   * **Hook:** \"Modal cuma Rp50 ribu, emang beneran bisa jualan dan untung?\"\n   * **Alasan:** Solusi praktis untuk masalah klasik modal terbatas.\n\n3. **Kesalahan Fatal Pemula**\n   * **Hook:** \"Kesalahan paling sering bikin bisnis pemula gulung tikar di bulan pertama.\"\n   * **Alasan:** Penonton suka belajar dari kesalahan orang lain agar aman.\n\n4. **Bongkar Biaya Tersembunyi UMKM**\n   * **Hook:** \"Kenapa jualan kencang tapi dompet tetap tipis? Ini jawabannya.\"\n   * **Alasan:** Mengangkat masalah *cash flow* secara konkret, bukan teori.\n\n5. **Strategi Harga Jual**\n   * **Hook:** \"Jangan asal kasih harga murah kalau nggak mau rugi.\"\n   * **Alasan:** Topik paling krusial dan dicari pelaku UMKM agar tidak salah hitung."
+      "output": "Siap, ini 5 ide Reels berdasarkan analisis Gilang:\n\n1. **Judul:** Jebakan Kasir UMKM\n   * **Hook:** \"Jangan bikin kesalahan fatal campur uang toko sama uang jajan!\"\n   * **Alasan:** Memicu *loss aversion*, langsung menyasar masalah krusial keuangan pemilik usaha.\n\n2. **Judul:** Gak Punya Modal?\n   * **Hook:** \"Modal cuma 50 ribu, emang beneran bisa jualan apa?\"\n   * **Alasan:** Sangat relevan dan menarik rasa penasaran audiens dengan keterbatasan modal.\n\n3. **Judul:** Atur Stok Tanpa Pusing\n   * **Hook:** \"Cara gampang atur keuangan UMKM tanpa bikin pusing kepala.\"\n   * **Alasan:** Menawarkan solusi instan dan praktis untuk masalah operasional sehari-hari.\n\n4. **Judul:** Jangan Jual Rugi\n   * **Hook:** \"Jangan bikin kesalahan hitung harga pokok jualan kalau gak mau boncos!\"\n   * **Alasan:** Memanfaatkan rasa takut rugi (*loss aversion*) yang sering dialami pemula.\n\n5. **Judul:** Ide Jualan Rumahan\n   * **Hook:** \"Modal tipis tapi omzet selangit, emang bisa? Ini buktinya.\"\n   * **Alasan:** Memberikan *WIIFT* (What's In It For Me) yang jelas, menjanjikan inspirasi cuan cepat."
     },
     {
       "id": "mila",
@@ -28,7 +28,7 @@
       "room": "brainstorm",
       "state": "selesai",
       "last_task": "Kritik ide Dion, buang yang lemah, pilih 3 terbaik dan perbaiki hook-nya. Urutkan dari pal",
-      "output": "Catatan untuk Dion: Ide 1, 3, dan 4 terlalu umum. Ganti dengan fokus aksi nyata.\n\n3 Ide Terbaik & Hook Baru (Urutan terkuat):\n\n1. **Bongkar Biaya Tersembunyi** (No. 4 Dion)\n   * **Hook:** \"Jualan rame tapi uang lari ke mana? Ini 'bocor halus' yang sering UMKM abaikan.\"\n   * **Alasan:** Paling relevan dengan masalah harian pemilik usaha.\n\n2. **Strategi Harga Jual** (No. 5 Dion)\n   * **Hook:** \"Cara hitung harga jual anti-rugi, walau saingan banting harga.\"\n   * **Alasan:** Langsung menjawab ketakutan terbesar UMKM saat bersaing.\n\n3. **Cek Sebelum Buka Usaha** (No. 1 Dion)\n   * **Hook:** \"Jangan sewa ruko dulu! Cek 3 hal ini biar nggak gulung tikar dalam 3 bulan.\"\n   * **Alasan:** Memicu rasa gentar (*FOMO*) dan mencegah kerugian besar."
+      "output": "Kritik untuk Dion: Ide 3 kurang kuat karena campur aduk (judul \"Stok\" tapi hook \"Keuangan\"). Ide 5 klise. \n\n3 terbaik yang direvisi (diurutkan dari terkuat):\n\n1. **Jebakan Uang Kas**\n   * **Hook:** \"Jangan bikin kesalahan fatal campur uang toko sama uang jajan!\"\n   * **Alasan:** Paling kuat memicu *loss aversion* (takut rugi) yang langsung relevan dengan pemilik UMKM.\n\n2. **Hitung Harga Jual**\n   * **Hook:** \"Jangan bikin kesalahan hitung harga modal kalau gak mau boncos tiap hari!\"\n   * **Alasan:** Solusi konkret untuk masalah klasik pebisnis kecil yang sering salah menentukan harga.\n\n3. **Modal 50 Ribu**\n   * **Hook:** \"Modal cuma 50 ribu, emang beneran bisa jualan apa?\"\n   * **Alasan:** Menawarkan rasa penasaran tinggi dan *WIIFT* (peluang cuan) instan."
     },
     {
       "id": "ale",
@@ -37,7 +37,7 @@
       "room": "kreatif",
       "state": "selesai",
       "last_task": "Tulis naskah Reels 30 detik untuk ide nomor 1 dari Mila. Hook pendek, satu ide per adegan,",
-      "output": "Siap. Ini naskah Reels 30 detik berdasarkan ide nomor 1 dari Mila (\"Bongkar Biaya Tersembunyi\").\n\n**Durasi:** 30 Detik  \n**Tema:** Bocor halus *cash flow* UMKM  \n\n---\n\n**[00:00 - 00:05] Adegan 1: Hook**\n* **Visual:** Kreator pegang kalkulator/dompet kosong, ekspresi bingung di depan toko.\n* **Teks/Suara:** \"Jualan rame tapi uang lari ke mana? Ini 'bocor halus' yang sering UMKM abaikan.\"\n\n**[00:05 - 00:15] Adegan 2: Masalah**\n* **Visual:** *Zoom-in* ke catatan kecil/struk belanja, teks poin muncul satu-satu.\n* **Teks/Suara:** \"Pertama, campur uang pribadi sama modal. Kedua, nggak hitung *packaging* dan tenaga sendiri. Ketiga, ambil untung harian buat foya-foya.\"\n\n**[00:15 - 00:25] Adegan 3: Solusi**\n* **Visual:** Kreator mencatat di buku besar/laptop dengan gaya tegas.\n* **Teks/Suara:** \"Mulai hari ini, wajib pisahkan rekening usaha. Gaji diri sendiri, dan catat semua biaya sekecil apa pun.\"\n\n**[00:25 - 00:30] Adegan 4: Call to Action (CTA)**\n* **Visual:** Menunjuk ke arah *caption* / kolom komentar.\n* **Teks/Suara:** \"Bisnis kamu sering boncos gara-gara apa? Coba tulis di komentar.\""
+      "output": "Siap. Ini naskah Reels 30 detik berdasarkan ide nomor 1 dari Mila.\n\n**Judul:** Jebakan Uang Kas\n**Target Durasi:** 30 Detik\n\n---\n\n**[00:00 - 00:04] Adegan 1: Hook**\n* **Visual:** Pemegang toko pegang dompet, muka cemas sambil geleng kepala. Teks besar di layar: \"Jangan Campur Uang Toko!\"\n* **Suara/Teks:** \"Jangan bikin kesalahan fatal campur uang toko sama uang jajan!\"\n\n**[00:04 - 00:15] Adegan 2: Masalah**\n* **Visual:** Jari telunjuk menunjuk kamera, lalu potong adegan buka laci kasir yang berantakan campur uang pribadi.\n* **Suara/Teks:** \"Sering gak sadar? Uang hasil jualan dipakai beli kopi, lama-lama modal usaha habis tanpa sisa.\"\n\n**[00:15 - 00:25] Adegan 3: Solusi**\n* **Visual:** Menulis di buku catatan kecil, pisahkan dua dompet berbeda warna. Teks: \"Pisah Rekening/Dompet!\"\n* **Suara/Teks:** \"Mulai hari ini, wajib pisahkan dompet kasir dan dompet pribadi. Gaji diri sendiri pakai nominal tetap, bukan dari laci toko.\"\n\n**[00:25 - 00:30] Adegan 4: Call to Action (CTA)**\n* **Visual:** Pemilik usaha senyum lega acungkan jempol. Teks: \"Simpan video ini biar gak lupa!\"\n* **Suara/Teks:** \"Bisnis sehat, dompet aman. Simpan video ini dan bagikan ke sesama pebisnis!\""
     },
     {
       "id": "zaki",
@@ -46,7 +46,7 @@
       "room": "brain",
       "state": "selesai",
       "last_task": "Review naskah Ale. Baris pertama jawabanmu harus persis 'KEPUTUSAN: SETUJU' atau 'KEPUTUSA",
-      "output": "KEPUTUSAN: SETUJU\n\nAlasan:\n1. Naskah sangat aplikatif dan langsung menyelesaikan masalah utama UMKM (bocor halus *cash flow*).\n2. Struktur durasi 30 detik sudah pas (Hook kuat, masalah jelas, solusi praktis, dan CTA interaktif)."
+      "output": "KEPUTUSAN: SETUJU\n\nAlasan:\n1. Naskah sudah on-point, sesuai dengan hook pemenang *loss aversion* dari analisis Mila.\n2. Alur 30 detik sangat pas untuk Reels: Masalah jelas, solusi praktis, dan CTA kuat."
     },
     {
       "id": "rara",
@@ -55,7 +55,7 @@
       "room": "video",
       "state": "selesai",
       "last_task": "Ubah naskah Ale menjadi 4 sampai 6 adegan video. Jawab HANYA dengan JSON array tanpa teks ",
-      "output": "Video 4 adegan, dengan suara.\n\n1. Jualan rame tapi uang lari ke mana?\n2. Campur uang pribadi dan modal usaha\n3. Wajib pisahkan rekening dan gaji diri\n4. Simpan video ini biar nggak boncos!",
+      "output": "Video 5 adegan, sebagian tanpa suara.\n\n1. Jangan Campur Uang Toko!\n2. Uang Jualan Habis Tanpa Sisa?\n3. Wajib Pisah Dompet & Rekening!\n4. Gaji Diri Pakai Nominal Tetap!\n5. Simpan Video Ini Biar Gak Lupa!",
       "file": "video/terbaru.mp4"
     },
     {
@@ -65,45 +65,45 @@
       "room": "sosmed",
       "state": "selesai",
       "last_task": "Siapkan antrean posting 3 hari: tiap hari tulis jam tayang, caption (maksimal 3 kalimat), ",
-      "output": "Siap, ini jadwal posting antrean Reels selama 3 hari berdasarkan naskah yang disetujui:\n\n**Hari 1**\n* **Jam Tayang:** 18.30 WIB\n* **Caption:** Jualan makin rame tapi saldo rekening kok mandek? Jangan-jangan kamu kena \"bocor halus\" ini. Yuk, benahi pencatatan keuangan bisnismu mulai sekarang!\n* **Hashtag:** #TipsUMKM #BisnisPemula #CashFlowUMKM #KeuanganBisnis #BelajarBisnis\n\n**Hari 2**\n* **Jam Tayang:** 12.00 WIB\n* **Caption:** Masih sering campur uang pribadi sama modal jualan? Ini jebakan paling sering bikin usaha kecil gulung tikar. Segera pisahkan rekeningmu!\n* **Hashtag:** #KelolaKeuangan #UMKMBerkelas #TipsUsaha #ModalUsaha #BisnisKuliner\n\n**Hari 3**\n* **Jam Tayang:** 19.00 WIB\n* **Caption:** Jangan biarkan kerja kerasmu sia-sia cuma karena salah hitung biaya operasional. Simpan video ini dan praktikan tipsnya hari ini!\n* **Hashtag:** #PengusahaMuda #StrategiBisnis #UMKMIndonesia #BisnisOnline #GajiPribadi"
+      "output": "Siap. Ini antrean posting 3 hari untuk Instagram Reels UMKM:\n\n**Hari 1**\n* **Jam Tayang:** 18.30 WIB\n* **Caption:** Campur uang toko dan uang pribadi bikin bisnis jalan di tempat. Mulai hari ini, rapikan keuangan usahamu biar gak boncos. Simpan video ini dan bagikan ke sesama pebisnis!\n* **Hashtag:** #TipsBisnis #KeuanganUMKM #KelolaKeuangan #BisnisPemula #UMKMBerkelas\n\n**Hari 2**\n* **Jam Tayang:** 12.00 WIB\n* **Caption:** Jangan asal pasang harga kalau gak mau rugi tiap hari. Pahami cara hitung modal yang benar. Yuk, evaluasi harga jualanmu sekarang!\n* **Hashtag:** #HargaJual #HitungModal #TipsUMKM #BisnisKecil #StrategiBisnis\n\n**Hari 3**\n* **Jam Tayang:** 19.00 WIB\n* **Caption:** Modal tipis bukan halangan buat mulai usaha. Cari tahu ide jualan minim modal tapi cuan maksimal di sini. Siap praktik hari ini?\n* **Hashtag:** #IdeJualan #ModalKecil #PeluangUsaha #UsahaRumahan #CuanUMKM"
     }
   ],
   "log": [
     {
-      "t": "01:25",
+      "t": "00:24",
       "agent": "gilang",
-      "text": "Karena data performa belum ada, analisis ini menggunakan **asumsi umum terbaik** untuk *niche* edukasi UMKM di Instagram Reels. Ini bukan da"
+      "text": "Karena data performa kosong, analisis ini menggunakan **asumsi umum terbaik**, bukan data nyata dari akun."
     },
     {
-      "t": "01:26",
+      "t": "00:26",
       "agent": "dion",
-      "text": "Siap, ini 5 ide Reels edukasi UMKM berdasarkan analisis Gilang:"
+      "text": "Siap, ini 5 ide Reels berdasarkan analisis Gilang:"
     },
     {
-      "t": "01:27",
+      "t": "00:27",
       "agent": "mila",
-      "text": "Catatan untuk Dion: Ide 1, 3, dan 4 terlalu umum. Ganti dengan fokus aksi nyata."
+      "text": "Kritik untuk Dion: Ide 3 kurang kuat karena campur aduk (judul \"Stok\" tapi hook \"Keuangan\"). Ide 5 klise. "
     },
     {
-      "t": "01:29",
+      "t": "00:29",
       "agent": "ale",
-      "text": "Siap. Ini naskah Reels 30 detik berdasarkan ide nomor 1 dari Mila (\"Bongkar Biaya Tersembunyi\")."
+      "text": "Siap. Ini naskah Reels 30 detik berdasarkan ide nomor 1 dari Mila."
     },
     {
-      "t": "01:30",
+      "t": "00:29",
       "agent": "zaki",
       "text": "KEPUTUSAN: SETUJU"
     },
     {
-      "t": "01:32",
+      "t": "00:31",
       "agent": "rara",
       "text": "["
     },
     {
-      "t": "01:34",
+      "t": "00:33",
       "agent": "bima",
-      "text": "Siap, ini jadwal posting antrean Reels selama 3 hari berdasarkan naskah yang disetujui:"
+      "text": "Siap. Ini antrean posting 3 hari untuk Instagram Reels UMKM:"
     }
   ],
-  "updated": "2026-12-26T01:34:10+07:00"
+  "updated": "2026-12-27T00:33:15+07:00"
 }
