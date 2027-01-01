@@ -10,7 +10,7 @@
       "room": "konten",
       "state": "selesai",
       "last_task": "Baca data performa konten (jika ada). Cari 3 pola hook yang menang dan 3 yang kalah, lengk",
-      "output": "Halo! Karena data performa yang kamu tempelkan kosong, analisis di bawah ini murni **asumsi umum** untuk niche edukasi UMKM di Instagram Reels, bukan berdasarkan data nyata akunmu.\n\n**3 Pola Hook yang Menang (Asumsi):**\n1. **Solusi Masalah Spesifik:** *\"Jualan sepi padahal udah posting tiap hari? Coba cara ini.\"* (Alasan: Langsung menyentuh *pain point* pelaku UMKM).\n2. **Angka/Studi Kasus:** *\"Cara UMKM ini omsetnya naik 3x lipat cuma pakai 1 strategi.\"* (Alasan: Menimbulkan rasa penasaran dan kredibel).\n3. **Mitos vs Fakta:** *\"Jangan pasang iklan di IG kalau belum tahu hal ini!\"* (Alasan: Memicu urgensi dan rasa takut rugi/*FOMO*).\n\n**3 Pola Hook yang Kalah (Asumsi):**\n1. **Terlalu Formal:** *\"Pengantar Strategi Pemasaran Digital untuk Usaha Kecil.\"* (Alasan: Membosankan, tidak cocok dengan gaya santai IG Reels).\n2. **Basabasi Terlalu Lama:** *\"Halo teman-teman, hari ini saya mau cerita tentang...\"* (Alasan: Penonton keburu *swipe* sebelum inti konten tersampaikan).\n3. **Terlalu Umum/Klise:** *\"Tips sukses bisnis dari nol.\"* (Alasan: Terlalu generik, tidak ada daya tarik unik).\n\nSilakan masukkan data performamu agar saya bisa menganalisis ulang berdasarkan data riil."
+      "output": "Karena data performa kosong, analisis berikut adalah **asumsi umum** berbasis tren Instagram Reels niche UMKM, bukan data nyata.\n\n**3 Pola Hook Menang:**\n1. **Bongkar Kesalahan Fatal:** *\"Jangan lakuin 1 hal ini kalau nggak mau bisnismu boncos!\"*\n   *Alasan:* Memicu *loss aversion* (takut rugi), bikin audiens langsung berhenti *scrolling*.\n2. **Studi Kasus / Angka Spesifik:** *\"Modal 50 ribu bisa dapet omzet jutaan, caranya gimana?\"*\n   *Alasan:* Konkret, realistis untuk skala UMKM, dan memicu rasa penasaran (*curiosity gap*).\n3. **Solusi Masalah Terbesar:** *\"Pusing sepi pembeli? Terapin trik simpel ini sekarang.\"*\n   *Alasan:* Menembak *pain point* utama audiens secara relevan dan langsung menjanjikan solusi instan.\n\n**3 Pola Hook Kalah:**\n1. **Intro Basa-basi:** *\"Halo semuanya, balik lagi bareng aku...\"*\n   *Alasan:* Membuang 3 detik emas pertama, audiens langsung *swipe away*.\n2. **Terlalu Teoretis/Kaku:** *\"Pentingnya memahami manajemen finansial untuk UMKM.\"*\n   *Alasan:* Bahasa terlalu formal, terdengar seperti kuliah, membosankan bagi audiens Reels.\n3. **Topik Terlalu Mengambang:** *\"Tips sukses berbisnis di tahun 2024.\"*\n   *Alasan:* Tidak ada urgensi, terlalu klise, dan tidak spesifik menyasar masalah teknis harian UMKM."
     },
     {
       "id": "dion",
@@ -19,7 +19,7 @@
       "room": "brainstorm",
       "state": "selesai",
       "last_task": "Dari temuan Gilang, buat 5 ide konten Reels. Tiap ide: judul, hook kalimat pertama, dan al",
-      "output": "Siap, ini 5 ide Reels edukasi UMKM gaya santai berdasarkan analisis Gilang:\n\n1. **Ide 1: Solusi Sepi**\n   - Judul: Cara Atasi Jualan Sepi\n   - Hook: *\"Jualan sepi padahal udah posting tiap hari? Coba cara ini.\"*\n   - Alasan: Langsung tembak *pain point* utama UMKM.\n\n2. **Ide 2: Studi Kasus Omset**\n   - Judul: Strategi UMKM Naik 3x Lipat\n   - Hook: *\"Cara UMKM ini omsetnya naik 3x lipat cuma pakai 1 strategi.\"*\n   - Alasan: Bangun rasa penasaran lewat hasil nyata.\n\n3. **Ide 3: Peringatan Iklan**\n   - Judul: Jangan Boncos Iklan IG\n   - Hook: *\"Jangan pasang iklan di IG kalau belum tahu hal ini!\"*\n   - Alasan: Picu rasa takut rugi (*FOMO*) agar ditonton sampai habis.\n\n4. **Ide 4: Evaluasi Bio**\n   - Judul: Kenapa Bio IG Kamu Sepi Pembeli\n   - Hook: *\"Gimana mau closing, kalau bio IG kamu masih kayak gini?\"*\n   - Alasan: Tegas dan menyoroti kesalahan fatal yang sering tidak disadari.\n\n5. **Ide 5: Modal Minim**\n   - Judul: Bikin Konten Tanpa Ribet\n   - Hook: *\"Modal HP doang, tapi bisa bikin konten jualan yang keliatan mahal?\"*\n   - Alasan: Menghilangkan alasan modal kecil bagi pelaku UMKM."
+      "output": "Siap, Dion ambil alih. Berdasarkan analisis Gilang, ini 5 ide Reels untuk UMKM:\n\n1. **Ide 1: Jangan Ganti Kemasan**\n   * Judul: Jebakan Desain Kemasan\n   * Hook: *\"Stop ganti-ganti desain kemasan kalau nggak mau pelanggan lupa sama brand kamu!\"*\n   * Alasan: Menyerang kesalahan umum pelaku UMKM yang boros budget.\n\n2. **Ide 2: Kasus Stok Menumpuk**\n   * Judul: Modal Macet Jadi Duit\n   * Hook: *\"Barang numpuk di gudang? Modal 100 ribu bisa ludes pakai cara ini.\"*\n   * Alasan: Solusi konkret untuk *pain point* terbesar (cashflow macet).\n\n3. **Ide 3: Bongkar Harga Jual**\n   * Judul: Rahasia Hitung HPP\n   * Hook: *\"Kenapa jualan rame tapi dompet tipis? Cek cara kamu hitung harga modal!\"*\n   * Alasan: Memicu rasa penasaran dan *loss aversion* (bisnis boncos tanpa sadar).\n\n4. **Ide 4: Optimasi Profil Instagram**\n   * Judul: Bio IG Bikin Pembeli Kabur\n   * Hook: *\"Bio IG-mu masih kayak gini? Pantesan calon pembeli langsung kabur.\"*\n   * Alasan: Visual dan langsung tunjukkan celah perbaikan teknis.\n\n5. **Ide 5: Trik Chat Pelanggan**\n   * Judul: Balas Chat Pembeli\n   * Hook: *\"Jualan online sering dicuekin habis kasih harga? Ubah kalimat chat-mu jadi kayak gini.\"*\n   * Alasan: Taktik praktis harian yang langsung bisa dipraktikkan UMKM."
     },
     {
       "id": "mila",
@@ -28,7 +28,7 @@
       "room": "brainstorm",
       "state": "selesai",
       "last_task": "Kritik ide Dion, buang yang lemah, pilih 3 terbaik dan perbaiki hook-nya. Urutkan dari pal",
-      "output": "Kritik ide Dion: Ide 1 dan 3 terlalu generik dan mirip contoh Gilang. Ide 5 kurang tajam di *pain point*.\n\n3 ide terbaik yang sudah dipertajam:\n\n1. **Ide 2 (Studi Kasus Omset)**\n   * **Hook Baru:** *\"Modal 50 ribu sehari, warung ibu ini bisa kebanjiran pesanan gara-gara trik ini.\"*\n   * **Alasan:** Kombinasi modal kecil dan hasil nyata paling ampuh buat UMKM.\n\n2. **Ide 4 (Evaluasi Bio)**\n   * **Hook Baru:** *\"Gimana orang mau transfer kalau bio IG toko kamu isinya cuma 'Welcome'?\"*\n   * **Alasan:** Menohok langsung kesalahan fatal yang sering diremehkan pebisnis pemula.\n\n3. **Ide 5 (Konten Modal HP)**\n   * **Hook Baru:** *\"Stop sewa fotografer! Produk kamu bisa keliatan mewah cuma pakai cahaya jendela.\"*\n   * **Alasan:** Solusi praktis dan hemat untuk yang malas mikir alat mahal."
+      "output": "Mila di sini. Ide Dion bagus, tapi Ide 1 & 4 dibuang: masalah kemasan bukan urgensi harian, dan audit bio IG sudah terlalu pasaran. \n\nIni 3 ide terbaik yang dipertajam:\n\n1. **Ide 3 (HPP & Boncos) – Paling Kuat**\n   * *Masalah:* Angka omzet menipu tapi uang habis.\n   * *Hook baru:* *\"Jualan rame tapi saldo ATM nggak nambah? Fix, cara hitung HPP kamu salah total!\"*\n\n2. **Ide 5 (Chat Ghosting) – Sangat Aplikatif**\n   * *Masalah:* Konversi chat rendah, bikin frustrasi harian.\n   * *Hook baru:* *\"Habis sebut harga langsung di-read doang? Ganti kalimat terakhirmu pakai cara ini.\"*\n\n3. **Ide 2 (Stok Macet) – Cashflow Mandek**\n   * *Masalah:* Stok mati bikin modal terkunci.\n   * *Hook baru:* *\"Jangan biarin barang numpuk jadi bangkai! Lakuin promo ini biar stok langsung ludes.\"*"
     },
     {
       "id": "ale",
@@ -37,7 +37,7 @@
       "room": "kreatif",
       "state": "selesai",
       "last_task": "Tulis naskah Reels 30 detik untuk ide nomor 1 dari Mila. Hook pendek, satu ide per adegan,",
-      "output": "Siap. Ini naskah Reels 30 detik untuk ide Mila (Studi Kasus Omset: Modal 50 ribu sehari, warung kebanjiran pesanan).\n\n**Durasi:** 30 Detik\n**Pemain:** Ale (Gaya santai, pegang *handphone* / tunjuk layar)\n\n---\n\n**[00.00 - 00.04] Scene 1: Hook**\n* **Visual:** Ale, muka serius dekat kamera, teks besar di tengah layar.\n* **Teks/Suara:** *\"Modal 50 ribu sehari, warung ibu ini bisa kebanjiran pesanan gara-gara trik ini.\"*\n\n**[00.04 - 00.12] Scene 2: Masalah**\n* **Visual:** Potong ke *footage* orang gulir HP atau bingung depan warung sepi.\n* **Teks/Suara:** *\"Banyak yang ngira iklan sosmed itu harus jutaan rupiah. Padahal bikin boncos kalau salah target.\"*\n\n**[00.12 - 00.22] Scene 3: Solusi/Trik**\n* **Visual:** Ale balik badan tunjuk layar hijau (*green screen*) isi contoh pengaturan *ads* lokal/kecil.\n* **Teks/Suara:** *\"Warung tadi cuma pakai fitur iklan jangkauan lokal radius 5 kilometer. Fokus ke emak-emak yang suka kulineran.\"*\n\n**[00.22 - 00.30] Scene 4: Call to Action (CTA)**\n* **Visual:** Ale senyum, tunjuk tombol *save* di bawah.\n* **Teks/Suara:** *\"Hasilnya? Chat WhatsApp nggak berhenti masuk. Coba cek caption buat langkah setting-nya. *Save* dulu biar nggak lupa!\"*\n\n---\n**Total Kata:** 79 kata. (Aman di bawah 200 kata, ritme cepat untuk Reels 30 detik)."
+      "output": "Siap, Ale tuliskan naskahnya.\n\n---\n\n**Naskah Reels: Rahasia Hitung HPP (Durasi: ~30 Detik)**\n\n**Adegan 1 (0-3 detik) – Hook**\n* **Visual:** Talenta menatap layar HP dengan muka panik, lalu menatap tajam ke kamera. Muncul teks besar di layar.\n* **Teks di Layar:** JUALAN RAME, SALDO KOSONG?\n* **Voice Over/Suara:** Jualan rame tapi saldo ATM nggak nambah? Fix, cara hitung HPP kamu salah total!\n\n**Adegan 2 (3-10 detik) – Masalah**\n* **Visual:** Talenta memegang kalkulator, geleng-geleng kepala.\n* **Teks di Layar:** Jangan cuma hitung bahan baku!\n* **Voice Over/Suara:** Kebanyakan seller cuma ngitung harga bahan baku doang. Padahal, boncosnya justru di biaya tak terlihat.\n\n**Adegan 3 (10-22 detik) – Solusi/Edukasi**\n* **Visual:** Tangan mencoret-coret buku catatan, menulis poin-poin biaya. B-roll lakban dan bubble wrap.\n* **Teks di Layar:** Masukin 3 biaya ini:\n1. Packing (dus, lakban)\n2. Kuota & listrik\n3. Gaji diri sendiri!\n* **Voice Over/Suara:** Catat ini: biaya lakban, plastik packing, kuota internet, sampai tenaga kamu sendiri itu WAJIB masuk HPP. Jangan kerja bakti!\n\n**Adegan 4 (22-30 detik) – Call to Action**\n* **Visual:** Talenta menunjuk ke arah bawah sambil tersenyum ramah.\n* **Teks di Layar:** Mau rumus hitungnya? Komen \"HPP\"\n* **Voice Over/Suara:** Mau template simpel buat hitung HPP biar nggak boncos lagi? Komen \"HPP\", nanti tak kirim link-nya!"
     },
     {
       "id": "zaki",
@@ -46,7 +46,7 @@
       "room": "brain",
       "state": "selesai",
       "last_task": "Review naskah Ale. Baris pertama jawabanmu harus persis 'KEPUTUSAN: SETUJU' atau 'KEPUTUSA",
-      "output": "KEPUTUSAN: SETUJU\n\nAlasan:\n1. Naskah sangat aplikatif dan sesuai dengan *pain point* UMKM (modal kecil vs hasil nyata).\n2. Durasi 30 detik (79 kata) pas dan menjaga ritme cepat khas Instagram Reels.\n3. Transisi dari hook, masalah, solusi, hingga CTA mengalir natural dan persuasif."
+      "output": "KEPUTUSAN: SETUJU\n\n1. **Struktur Efektif:** Memiliki hook kuat berbasis *pain point* nyata (omzet ramai vs saldo kosong) dan durasi pas (~30 detik) untuk retensi Reels.\n2. **Solusi Konkret:** Poin edukasi langsung to-the-point dan relevan bagi UMKM (memasukkan biaya packing, operasional, hingga gaji diri sendiri).\n3. **CTA Jelas:** Ajakan bertindak mengarahkan interaksi spesifik (komen \"HPP\") yang memicu *engagement* dan automasi DM."
     },
     {
       "id": "rara",
@@ -55,7 +55,7 @@
       "room": "video",
       "state": "selesai",
       "last_task": "Ubah naskah Ale menjadi 4 sampai 6 adegan video. Jawab HANYA dengan JSON array tanpa teks ",
-      "output": "Video 5 adegan, dengan suara.\n\n1. Modal 50 ribu sehari warung ini banjir pesanan\n2. Iklan mahal bikin boncos kalau salah target\n3. Pasang iklan lokal radius 5 kilometer\n4. Cek caption buat cara setting-nya\n5. Save video ini biar nggak lupa",
+      "output": "Video 5 adegan, dengan suara.\n\n1. JUALAN RAME TAPI SALDO ATM KOSONG?\n2. JANGAN CUMA HITUNG BAHAN BAKU\n3. BIAYA PACKING, LISTRIK, DAN KUOTA\n4. JANGAN LUPA GAJI DIRI SENDIRI\n5. SIMPAN VIDEO INI BIAR GAK BONCOS",
       "file": "video/terbaru.mp4"
     },
     {
@@ -65,45 +65,45 @@
       "room": "sosmed",
       "state": "selesai",
       "last_task": "Siapkan antrean posting 3 hari: tiap hari tulis jam tayang, caption (maksimal 3 kalimat), ",
-      "output": "Siap, ini jadwal posting 3 hari berdasarkan naskah Ale:\n\n**Hari 1 (Video Utama: Studi Kasus Iklan 50 Ribu)**\n* **Jam Tayang:** 11.30 WIB\n* **Caption:** Modal 50 ribu doang ternyata bisa bikin warung kebanjiran pesanan kalau targetnya tepat. Kuncinya ada di fitur iklan jangkauan lokal radius 5 km biar nggak boncos. Langkah setting detailnya sudah aku tulis di video, jangan lupa *save*!\n* **Hashtag:** #BelajarBisnis #TipsUMKM #StrategiMarketing #BisnisKecil #IklanInstagram\n\n**Hari 2 (Follow-up: Bedah Setting Iklan Lokal)**\n* **Jam Tayang:** 19.00 WIB\n* **Caption:** Kemarin banyak yang bingung cara batasi radius iklan cuma 5 km di HP. Caranya gampang: masuk menu Ads, pilih lokasi spesifik, lalu geser radiusnya ke toko kamu. Ada kendala pas coba setting?\n* **Hashtag:** #TipsBisnisOnline #UMKMIndonesia #PemasaranDigital #TutorialIklan #SuksesBisnis\n\n**Hari 3 (Studi Kasus: Kesalahan Target Audiens)**\n* **Jam Tayang:** 12.00 WIB\n* **Caption:** Jangan langsung pasang iklan kalau belum tahu siapa pembeli utama tokomu. Menarget audiens terlalu luas cuma bikin saldo habis tanpa ada penjualan masuk. Yuk, evaluasi lagi target pasar kamu hari ini!\n* **Hashtag:** #EdukasiBisnis #IdeUsaha #PebisnisPemula #CuanDariRumah #StrategiBisnis"
+      "output": "Bima di sini. Ini jadwal posting 3 hari berbasis naskah HPP yang disetujui:\n\n**Hari 1 (Video Utama: Reels HPP)**\n* **Jam Tayang:** 11.30 WIB (jam istirahat)\n* **Caption:** Jualan kelihatan laris manis tapi pas cek saldo ATM ternyata zonk? Bisa jadi rumus HPP kamu masih belum tuntas ngitung biaya packing sampai kuota. Mau template hitung HPP gratis biar nggak boncos lagi? Komen \"HPP\" di bawah, langsung dikirim ke DM!\n* **Hashtag:** #TipsUMKM #BelajarBisnis #KeuanganUMKM #BisnisKecil #HPP\n\n**Hari 2 (Follow-up: Carousel Detail Biaya Tersembunyi)**\n* **Jam Tayang:** 19.00 WIB (jam santai malam)\n* **Caption:** Kemarin kita udah bahas soal HPP, sekarang cek slide ini buat rincian biaya tak terlihat yang sering kelupaan. Jangan sampai lakban dan listrik bikin modal kamu ambyar tanpa sadar. Simpan postingan ini biar nggak bingung pas mau restock barang!\n* **Hashtag:** #TipsBisnisOnline #ManajemenBisnis #UMKMIndonesia #StrategiBisnis #EdukasiBisnis\n\n**Hari 3 (Engagement Push: Single Post Reminder/Meme)**\n* **Jam Tayang:** 12.00 WIB (jam makan siang)\n* **Caption:** Reminder buat yang punya usaha sendiri: gaji kamu sebagai owner itu wajib dihitung di awal, bukan sisa-sisa omzet. Jangan kerja bakti di bisnis sendiri terus-terusan. Menurut kamu, biaya apa yang paling sering bikin boncos tanpa disadari?\n* **Hashtag:** #CurhatUMKM #PengusahaMuda #OwnerBisnis #OperasionalBisnis #ScaleUpBisnis"
     }
   ],
   "log": [
     {
-      "t": "02:41",
+      "t": "02:30",
       "agent": "gilang",
-      "text": "Halo! Karena data performa yang kamu tempelkan kosong, analisis di bawah ini murni **asumsi umum** untuk niche edukasi UMKM di Instagram Ree"
+      "text": "Karena data performa kosong, analisis berikut adalah **asumsi umum** berbasis tren Instagram Reels niche UMKM, bukan data nyata."
     },
     {
-      "t": "02:41",
+      "t": "02:32",
       "agent": "dion",
-      "text": "Siap, ini 5 ide Reels edukasi UMKM gaya santai berdasarkan analisis Gilang:"
+      "text": "Siap, Dion ambil alih. Berdasarkan analisis Gilang, ini 5 ide Reels untuk UMKM:"
     },
     {
-      "t": "02:42",
+      "t": "02:32",
       "agent": "mila",
-      "text": "Kritik ide Dion: Ide 1 dan 3 terlalu generik dan mirip contoh Gilang. Ide 5 kurang tajam di *pain point*."
+      "text": "Mila di sini. Ide Dion bagus, tapi Ide 1 & 4 dibuang: masalah kemasan bukan urgensi harian, dan audit bio IG sudah terlalu pasaran. "
     },
     {
-      "t": "02:44",
+      "t": "02:32",
       "agent": "ale",
-      "text": "Siap. Ini naskah Reels 30 detik untuk ide Mila (Studi Kasus Omset: Modal 50 ribu sehari, warung kebanjiran pesanan)."
+      "text": "Siap, Ale tuliskan naskahnya."
     },
     {
-      "t": "02:45",
+      "t": "02:32",
       "agent": "zaki",
       "text": "KEPUTUSAN: SETUJU"
     },
     {
-      "t": "02:47",
+      "t": "02:34",
       "agent": "rara",
       "text": "["
     },
     {
-      "t": "02:48",
+      "t": "02:35",
       "agent": "bima",
-      "text": "Siap, ini jadwal posting 3 hari berdasarkan naskah Ale:"
+      "text": "Bima di sini. Ini jadwal posting 3 hari berbasis naskah HPP yang disetujui:"
     }
   ],
-  "updated": "2027-01-01T02:48:55+07:00"
+  "updated": "2027-01-02T02:35:01+07:00"
 }
